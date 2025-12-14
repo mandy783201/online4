@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matt's Games Collection - 遊戲首頁</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #f8fafc;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center p-6 bg-gradient-to-br from-slate-100 to-slate-200">
+
+    <div class="max-w-4xl w-full">
+        <!-- Header -->
+        <div class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-black text-slate-800 mb-4 tracking-tight">
+                🎮 網頁遊戲專區
+            </h1>
+            <p class="text-slate-500 text-lg">
+                精選好玩的互動小遊戲，點擊下方卡片立即遊玩
+            </p>
+        </div>
+
+        <!-- Grid Container -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Dobble Card -->
+            <a href="https://mattsue.my.canva.site/dobble" target="_blank" class="block group">
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden transition-all duration-300 card-hover hover:shadow-2xl border-b-4 border-indigo-500 h-full flex flex-col">
+                    <div class="bg-indigo-500 p-6 flex justify-center items-center h-32 group-hover:bg-indigo-600 transition-colors">
+                        <span class="text-6xl filter drop-shadow-md">👀</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col items-center text-center">
+                        <h2 class="text-2xl font-bold text-gray-800 mb-2 group-hover:text-indigo-600 transition-colors">多寶遊戲</h2>
+                        <p class="text-gray-500 text-sm mb-4">考驗眼力的圖案配對遊戲，找出兩張卡片中相同的符號。</p>
+                        <span class="mt-auto inline-block bg-indigo-50 text-indigo-600 px-4 py-2 rounded-full text-sm font-bold group-hover:bg-indigo-100">立即遊玩 &rarr;</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Light Game Card -->
+            <a href="https://mattsue1003.github.io/lightgame/" target="_blank" class="block group">
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden transition-all duration-300 card-hover hover:shadow-2xl border-b-4 border-yellow-500 h-full flex flex-col">
+                    <div class="bg-yellow-400 p-6 flex justify-center items-center h-32 group-hover:bg-yellow-500 transition-colors">
+                        <span class="text-6xl filter drop-shadow-md">⚡</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col items-center text-center">
+                        <h2 class="text-2xl font-bold text-gray-800 mb-2 group-hover:text-yellow-600 transition-colors">反應力遊戲</h2>
+                        <p class="text-gray-500 text-sm mb-4">測試你的極限反應速度，看到信號瞬間做出動作。</p>
+                        <span class="mt-auto inline-block bg-yellow-50 text-yellow-600 px-4 py-2 rounded-full text-sm font-bold group-hover:bg-yellow-100">立即遊玩 &rarr;</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Arrow Game Card -->
+            <a href="https://mattsue1003.github.io/arrow/" target="_blank" class="block group">
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden transition-all duration-300 card-hover hover:shadow-2xl border-b-4 border-emerald-500 h-full flex flex-col">
+                    <div class="bg-emerald-500 p-6 flex justify-center items-center h-32 group-hover:bg-emerald-600 transition-colors">
+                        <span class="text-6xl filter drop-shadow-md">⬆️</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col items-center text-center">
+                        <h2 class="text-2xl font-bold text-gray-800 mb-2 group-hover:text-emerald-600 transition-colors">箭頭遊戲</h2>
+                        <p class="text-gray-500 text-sm mb-4">方向感大考驗！跟隨箭頭指示做出正確的判斷。</p>
+                        <span class="mt-auto inline-block bg-emerald-50 text-emerald-600 px-4 py-2 rounded-full text-sm font-bold group-hover:bg-emerald-100">立即遊玩 &rarr;</span>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+
+        <div class="mt-12 text-center text-gray-400 text-sm">
+            © Matt's Games Collection
+        </div>
+    </div>
+
+</body>
+</html>
